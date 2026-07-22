@@ -1,0 +1,18 @@
+{
+  "stage": "in_development",
+  "purpose": "local_only",
+  "tags": ["granspace-test", "fixture"],
+  "webUrl": "http://localhost:3000",
+  "startCommand": "npm start",
+  "install": [
+    "npm install",
+    "node scripts/slow-install.js",
+    "node scripts/done.js"
+  ],
+  "autoStart": true,
+  "env": {
+    "TEST_PUBLIC": "hello-from-granspace-json",
+    "INSTALL_DELAY_MS": "30000",
+    "INSTALL_SHOULD_FAIL": "false"
+  }
+}

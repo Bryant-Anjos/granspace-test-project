@@ -1,0 +1,14 @@
+{
+  "name": "granspace-test-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Disposable fixture to test Granspace: granspace.json auto-config, install feedback, and env injection. Zero dependencies (Node built-ins only).",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}
